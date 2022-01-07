@@ -1,8 +1,2 @@
-# Welcome to AutoCompliance
-
-## Install
-<TO-DO>
-
-## Build
-<TO-DO>
-
+# Introduction to AutoCompliance
+<TODO>
